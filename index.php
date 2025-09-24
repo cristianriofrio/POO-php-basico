@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-// ===== Clases =====
+//Clases
 class Publicacion
 {
     protected string $titulo;
@@ -42,7 +42,7 @@ class Libro extends Publicacion
     }
 }
 
-// ===== Uso =====
+// Uso
 $pub = new Publicacion("Revista Tech", "Varios");
 $lib = new Libro("Diseño de Software", "R. Martin", "978-0132350884", 464);
 
